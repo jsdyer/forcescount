@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "url": "https://open.canada.ca/data/api/3/action/package_show?id=460aa2e0-5a37-47cf-a858-98b4327d29de",
+      "sha256": "08d1c4d12f223c291cea209bba7dbea545abe13ac3f78c81b56cf77770522ac6",
+      "bytes": 7686,
+      "retrieved_utc": "2026-12-24T22:06:22+00:00"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/460aa2e0-5a37-47cf-a858-98b4327d29de/resource/affafb5b-068e-49fe-8abe-60c345e044e4/download/od-2019-00005-caf-regular-force-members-by-rank.csv",
+      "sha256": "d436210362c876f31969795e8f24423af4e52075f4c0412c3d27aa46cf7c52ed",
+      "bytes": 2945,
+      "retrieved_utc": "2026-12-24T22:06:22+00:00"
+    },
+    {
+      "url": "https://open.canada.ca/data/dataset/460aa2e0-5a37-47cf-a858-98b4327d29de/resource/9a0968c1-d2c2-4707-9a10-a9d22452441c/download/caf-reg-force-members-by-rank.csv",
+      "sha256": "b7600a79d8f55503ae84a2a60201318b2366a35a84cade41a0418a54a2b3c13d",
+      "bytes": 3028,
+      "retrieved_utc": "2026-12-24T22:06:22+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "rank_affafb5b-068e-49fe-8abe-60c345e044e4-9e6916e622ab94af.csv",
+      "sha256": "9e6916e622ab94af4f8917eb10f234e9c96a82ce01a61965fb0b2aea18bff670",
+      "rows": 420
+    },
+    {
+      "file": "rank_9a0968c1-d2c2-4707-9a10-a9d22452441c-006722b0fbaaf879.csv",
+      "sha256": "006722b0fbaaf879a1d04dfc2bba075dcf5c741aff96e31288090aca44b4b565",
+      "rows": 435
+    }
+  ]
+}

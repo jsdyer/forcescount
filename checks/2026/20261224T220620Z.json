@@ -1,0 +1,9 @@
+{
+  "checked_at": "2026-12-24T22:06:22+00:00",
+  "started_at": "2026-12-24T22:06:20+00:00",
+  "source_scope": "National Defence reports current strength, recruiting and historical Regular Force rank counts at March 31.",
+  "programs": [
+    "refresh.py"
+  ],
+  "sha256": "034e6604052c8245b4914fefbdb4a3c6c797b927b1126fa77447e51ed5f2138c"
+}
