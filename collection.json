@@ -1,0 +1,8 @@
+{
+  "programs": [
+    "refresh.py"
+  ],
+  "scope": "National Defence reports current strength, recruiting and historical Regular Force rank counts at March 31.",
+  "selector": "pick",
+  "source": "https://www.canada.ca/en/department-national-defence/corporate/organizational-structure/military-personnel-command/state-of-the-canadian-armed-forces.html"
+}

@@ -1,0 +1,22 @@
+{
+  "sources": [
+    {
+      "url": "https://www.canada.ca/en/department-national-defence/corporate/organizational-structure/military-personnel-command/state-of-the-canadian-armed-forces.html",
+      "sha256": "e9e1a1828acf12a8daf1c685daa62bc28f451e7e1eeaa7ed3fdab1f565c5e1b6",
+      "bytes": 35388,
+      "retrieved_utc": "2026-12-24T22:00:56+00:00"
+    }
+  ],
+  "outputs": [
+    {
+      "file": "staffing-459234b4dead9a48.csv",
+      "sha256": "459234b4dead9a48f84498becbeb4d6dea95d9d7da54d783d5e289153b615397",
+      "rows": 14
+    },
+    {
+      "file": "external_enrolment-c5233057a34bcbcf.csv",
+      "sha256": "c5233057a34bcbcf52701557f43651e63dc326f1dfc166d9c8cd19d28470ac2f",
+      "rows": 6
+    }
+  ]
+}

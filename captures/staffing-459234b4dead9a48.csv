@@ -1,0 +1,15 @@
+as_of,measure,series,actual,target
+2026-11-30,total_strength,Regular Force,69775,71500
+2026-11-30,average_paid_strength_12m,Primary Reserve,26229,30000
+2026-11-30,total_members,Primary Reserve,33708,
+2026-11-30,fiscal_ytd_intake,External,5510,8200
+2026-11-30,fiscal_ytd_intake,Internal,563,900
+2026-11-30,fiscal_ytd_intake,Total,6073,9100
+2026-11-30,intake_by_occupation_authority,Royal Canadian Navy (RCN),955,1426
+2026-11-30,strength_by_occupation_authority,Royal Canadian Navy (RCN),8391,
+2026-11-30,intake_by_occupation_authority,Canadian Army (CA),2407,3882
+2026-11-30,strength_by_occupation_authority,Canadian Army (CA),22986,
+2026-11-30,intake_by_occupation_authority,Royal Canadian Air Force (RCAF),1090,1610
+2026-11-30,strength_by_occupation_authority,Royal Canadian Air Force (RCAF),15145,
+2026-11-30,intake_by_occupation_authority,Other,1621,2182
+2026-11-30,strength_by_occupation_authority,Other,23253,

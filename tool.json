@@ -1,16 +1,29 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "forcescount",
+  "title": "Forces Count",
+  "description": "How many people serve in Canada’s military? Compare recruiting progress with total membership and explore rank counts since 1997.",
+  "category": "explorers",
+  "tags": [
+    "DND",
+    "CAF",
+    "military",
+    "army",
+    "navy",
+    "air",
+    "force",
+    "personnel",
+    "recruiting",
+    "ranks",
+    "reserve"
+  ],
+  "icon": "badge-check",
+  "url": "/forcescount/",
+  "source": "https://github.com/jsdyer/forcescount",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "snapshot",
+    "detail": "National Defence reports current strength, recruiting and historical Regular Force rank counts at March 31.",
+    "cadence": "Weekly source checks"
   }
 }

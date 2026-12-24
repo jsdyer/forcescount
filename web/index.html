@@ -1,40 +1,47 @@
 <!doctype html>
-<html lang="en-CA" data-theme="forest">
+<html lang="en-CA">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="{{DESCRIPTION}}">
-  <title>{{TITLE}} · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script>
-  {{VISIT_COUNTER}}
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>How many people serve in the Canadian Armed Forces? · Forces Count</title>
+<meta name="description" content="Compare the size of Canada's Regular Force and Primary Reserve, recruitment goals and annual counts by rank since 1997.">
+<link href="style.css" rel="stylesheet"><script defer src="data.js"></script><script defer src="app.js"></script>
 </head>
-<body data-tool-id="{{TOOL_ID}}">
-  <a class="skip" href="#main">Skip to content</a>
-  <header><a href="https://coolcode.ca/">← CoolCode.ca</a><a href="{{SOURCE_URL}}">Source &amp; instructions ↗</a></header>
-  <main id="main">
-    <h1>{{TITLE}}</h1>
-    <p class="intro">{{DESCRIPTION}}</p>
-    {{COMMITMENTS}}
-    <section aria-labelledby="example-title">
-      <h2 id="example-title">Remove duplicate lines</h2>
-      <p>Edit the city names or paste your own list, one item per line. The first copy of each line keeps its place.</p>
-      <p id="status" role="status" aria-live="polite">3 unique lines. 1 duplicate removed.</p>
-      <div class="panels">
-        <div><label for="input">Original lines</label><textarea id="input" rows="5" maxlength="100000" spellcheck="false" placeholder="Paste one item per line">Halifax
-Langley
-Halifax
-Vancouver</textarea></div>
-        <div><label for="output">Cleaned lines</label><textarea id="output" rows="5" readonly spellcheck="false">Halifax
-Langley
-Vancouver</textarea></div>
-      </div>
-      <div class="actions"><button id="sample" type="button">Restore example</button><button id="clear" type="button">Clear</button><button id="copy" type="button" hidden>Copy result</button></div>
-      <noscript><p>This tool needs JavaScript to process your text. The source is available above.</p></noscript>
-    </section>
-    <!-- common-use-links -->
-    <aside aria-label="Privacy"><strong>Stays on your device.</strong> The browser processes your text in this tab. Reloading clears it.</aside>
-  </main>
-  <footer>Part of <a href="https://coolcode.ca/">the CoolCode collection</a>. {{ISSUE_LINK}}</footer>
-</body>
-</html>
+<body>
+<nav aria-label="Site"><a href="https://coolcode.ca/">CoolCode.ca</a> / <b>Forces Count</b><a href="#history">Since 1997 ↓</a></nav>
+<main>
+<header><p class="k">01 &nbsp; / &nbsp; People in uniform</p>
+<h1>How many people serve in Canada’s military?</h1>
+<p>Start with the Regular Force. Then see why the number serving in the Primary Reserve depends on how you count.</p>
+<small data-coolcode-commitments>No CoolCode account · No ads · <a href="/about/#our-commitments">How CoolCode works</a></small></header>
+<noscript>Turn on JavaScript to compare the figures, or follow the original reports below.</noscript>
+<div class="controls"><label>What should we count?<select id="pick"><option>Regular Force members</option><option>Primary Reserve · average paid</option><option>Recruitment · all intake</option><option>Recruitment · external</option><option>Recruitment · internal transfers</option></select></label>
+<label>Report date<select id="when"></select></label></div>
+<section class="deck" id="result" aria-live="polite">
+<div><p class="k" id="label"></p><strong id="num"></strong><p id="gap"></p><p class="take" id="note"></p></div>
+<div><div id="formation" aria-hidden="true"></div><p id="scale"></p><a href="#notes">What counts as a member?</a></div></section>
+<section class="paper"><p class="k">02 &nbsp; / &nbsp; Where people serve</p>
+<h2>Who makes up the Regular Force?</h2>
+<p>These groups describe who manages an occupation. A medical technician supporting sailors may sit in a shared trade. The bars cannot tell us how many people are on a ship or ready to deploy.</p>
+<label>Show by occupation group<select id="group"><option>Share of total strength</option><option>Progress toward intake target</option></select></label>
+<div id="groups"></div><small id="gnote"></small>
+</section>
+<section class="paper"><p class="k">03 &nbsp; / &nbsp; New arrivals</p>
+<h2>How many joined each year?</h2><p>External enrolments in completed fiscal years, April to March. These include transfers from several smaller reserve components. A new arrival and a departure in the same year can cancel each other out in the headcount.</p><div id="joining"></div><p id="joins"></p></section>
+<section class="history" id="history"><p class="k">04 &nbsp; / &nbsp; The longer view</p>
+<h2>What did the force look like in your year?</h2>
+<p>Pick a March 31 and a rank. Compare two years in the same edition, then check how the publisher revised the numbers.</p>
+<div class="controls"><label>Rank or group<select id="rank"></select></label><label>Edition<select id="edition"></select></label><label>From<select id="start"></select></label><label>To<select id="finish"></select></label></div>
+<h3 id="verdict" aria-live="polite"></h3><div class="timeline" id="timeline"></div><div class="ends"></div>
+<p id="revision"></p>
+<details><summary>Read each year in a table</summary><table><thead><tr><th>March 31</th><th>People</th><th>Annual change</th></tr></thead><tbody id="rows"></tbody></table></details>
+<a id="ranklink" href="https://open.canada.ca/data/en/dataset/460aa2e0-5a37-47cf-a858-98b4327d29de">Download selected DND rank CSV ↗</a>
+</section>
+<section id="notes"><p class="k">05 &nbsp; / &nbsp; Sources &amp; definitions</p>
+<h2>Three numbers, three questions</h2>
+<p><b>Strength</b> counts members on the reporting date, including people in training. <b>Average paid strength</b> averages how many Primary Reserve members were paid each month over twelve months. <b>Intake</b> counts entries into the Regular Force so far in the fiscal year. A transfer from the Primary Reserve counts as internal intake. Neither recruits nor transfers alone measure net growth.</p>
+<p><a id="source" href="https://www.canada.ca/en/department-national-defence/corporate/organizational-structure/military-personnel-command/state-of-the-canadian-armed-forces.html">DND · State of the Canadian Armed Forces</a> supplies the staffing, intake and enrolment tables. Divide the selected count by its own target for progress. The formation rounds to whole percentage points. The date selector keeps distinct versions when the figures change.</p>
+<p><a href="https://open.canada.ca/data/en/dataset/460aa2e0-5a37-47cf-a858-98b4327d29de">DND · Regular Force members by rank</a> uses the year in which each fiscal year ends. All ranks sums the published rows. The rank totals come from a separate series and can be revised. We keep them separate from the more recent staffing report.</p>
+<p>Adapted from National Defence under the <a href="https://open.canada.ca/en/open-government-licence-canada">Open Government Licence – Canada</a>. Independent analysis. No government endorsement. Selections stay in this browser.</p>
+<p><a href="forces.json" download>Save the data</a> · <a href="https://github.com/jsdyer/forcescount/tree/main/captures">Saved editions and checks</a> · <a href="https://coolcode.ca/defencebench/">What does Canada spend on defence?</a></p>
+</section></main><footer>Forces Count · By Jeffrey Dyer</footer>
+</body></html>
